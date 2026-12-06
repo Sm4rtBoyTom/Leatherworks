@@ -3,576 +3,675 @@
 		"English": "Metal Box with Leather Preparing",
 		"Turkish": "Deri Yapım Seti İçeren Metal Kutu",
 		"Russian": "Металический контейнер с обработаннай кожей ",
-		"Italian": "Scatola in Metallo con Preparazione della Pelle"
+		"Italian": "Scatola in Metallo con Preparazione della Pelle",
+		"French (France)": "Bac métallique de tannage"
 	},
 	"GAMEPLAY_MetalBoxTanningDescription": {
 		"English": "A box containing tanning and scraped leather to make leather.",
 		"Turkish": "Deri yapmak için tabaklanmış ve kazınmış deri içeren bir kutu.",
 		"Russian": "Контейнер с обработанной кожей, замоченной в дубильном составе.",
-		"Italian": "Una scatola che contiene concia e pelle raschiata per creare pelle."
+		"Italian": "Una scatola che contiene concia e pelle raschiata per creare pelle.",
+		"French (France)": "Un bac contenant du tanin et un cuir raclé pour fabriquer du cuir."
 	},
 	"GAMEPLAY_MetalBoxTanFilled": {
 		"English": "Metal Box with Tanning",
 		"Turkish": "Tabaklama İçeren Metal Kutu",
 		"Russian": "Металический контейнер с дубильным составом",
-		"Italian": "Scatola di Mettallo con Concia"
+		"Italian": "Scatola di Mettallo con Concia",
+		"French (France)": "Boîte métallique remplie de tanin"
 	},
 	"GAMEPLAY_MetalBoxTanFilledDescription": {
 		"English": "A metal box filled with tanning to prepare leather.",
 		"Turkish": "Deri yapmak için tabaklama ile doldurulmuş metal bir kutu.",
 		"Russian": "Металический контейнер до краев наполненный дубильным составом. Требуеться сюда добавить обработанную кожу.",
-		"Italian": "Una scatola di metallo riempita di concia per preparare la pelle."
+		"Italian": "Una scatola di metallo riempita di concia per preparare la pelle.",
+		"French (France)": "Une boîte en métal remplie de tanins pour préparer le cuir."
 	},
 	"GAMEPLAY_MetalBoxTanned": {
 		"English": "Metal Box with Prepared Leather",
 		"Turkish": "Hazır Deri İçeren Metal Kutu",
 		"Russian": "Металический контейнер со свежей кожей",
-		"Italian": "Scatola di Metallo con Pelle Preparata"
+		"Italian": "Scatola di Metallo con Pelle Preparata",
+		"French (France)": "Boîte métallique contenant du cuir préparé"
 	},
 	"GAMEPLAY_MetalBoxTannedDescription": {
 		"English": "A metal box containing prepared leather.",
 		"Turkish": "Hazır deri içeren metal bir kutu.",
 		"Russian": "Контейнер в котором осталась только свежая кожа после просушки.",
-		"Italian": "Una scatola di metallo che contiene pelle preparata."
+		"Italian": "Una scatola di metallo che contiene pelle preparata.",
+		"French (France)": "Boîte métallique contenant du cuir préparé"
 	},
 	"GAMEPLAY_LeatherScraped": {
 		"English": "Scraped Leather",
 		"Turkish": "Yüzülmüş Deri",
 		"Russian": "Обработанная кожа",
-		"Italian": "Pelle Raschiata"
+		"Italian": "Pelle Raschiata",
+		"French (France)": "Cuir raclé"
 	},
 	"GAMEPLAY_LeatherScrapedDescription": {
 		"English": "A piece of raw leather, that has been cleaned and cut from animal hide.",
 		"Turkish": "Temizlenmiş ve hayvan derisinden kesilmiş bir parça ham deri.",
 		"Russian": "Кусок обработанной кожи, который остался после обработки шкуры животного.",
-		"Italian": "Un pezzo di pelle cruda, che è stata pulita e tagliata dalla pelle di un animale."
+		"Italian": "Un pezzo di pelle cruda, che è stata pulita e tagliata dalla pelle di un animale.",
+		"French (France)": "Un cuir raclé et nettoyée, prêt à être plongé dans le tanin."
 	},
 	"GAMEPLAY_TreeBark": {
 		"English": "Tree Bark",
 		"Turkish": "Ağaç Kabuğu",
 		"Russian": "Древесная кора",
-		"Italian": "Corteccia di Albero"
+		"Italian": "Corteccia di Albero",
+		"French (France)": "Écorce d'arbre"
 	},
 	"GAMEPLAY_TreeBarkDescription": {
 		"English": "The bark from a tree. Might be handy for tanning.",
 		"Turkish": "Bir ağacın kabuğu. Bronzlaşmak için kullanışlı olabilir.",
 		"Russian": "Упавшая кора с дерева. Может бысть использована для приготовления дубильного состава.",
-		"Italian": "Corteccia da un albero. Potrebbe essere utile per la conciatura."
+		"Italian": "Corteccia da un albero. Potrebbe essere utile per la conciatura.",
+		"French (France)": "L'écorce d'un arbre. Pourrait s'avérer utile pour le tannage."
 	},
 	"GAMEPLAY_BarkMultiple": {
 		"English": "Pieces",
 		"Turkish": "Parçalar",
 		"Russian": "",
-		"Italian": "Pezzi"
+		"Italian": "Pezzi",
+		"French (France)": "Écorces d'arbre"
 	},
 	"GAMEPLAY_BarkRope": {
 		"English": "Bark Cordage",
 		"Turkish": "Ağaç Kabuğu Lifinden Halat",
 		"Russian": "Нитка из коры",
-		"Italian": "Cordame di Corteccia"
+		"Italian": "Cordame di Corteccia",
+		"French (France)": "Corde en écorce"
 	},
 	"GAMEPLAY_BarkRopeDescription": {
 		"English": "A simple rope made out of bark fibers. Surprisingly strong.",
 		"Turkish": "Ağaç kabuğu liflerinden yapılmış basit bir halat. Şaşırtıcı derecede güçlü.",
 		"Russian": "Простая нитка, вырезаная из древесной коры. Довольно прочная. Из нескольких можно собрать пучок ниток.",
-		"Italian": "Una semplice corda fatta dalle fibre della corteccia. Sorprendentemente forte."
+		"Italian": "Una semplice corda fatta dalle fibre della corteccia. Sorprendentemente forte.",
+		"French (France)": "Une corde simple, faite de fibres d’écorce. Étonnamment solide."
 	},
 	"GAMEPLAY_CookedTanning": {
 		"English": "Tanning",
 		"Turkish": "Tabaklama",
 		"Russian": "Дубильный состав",
-		"Italian": "Concia"
+		"Italian": "Concia",
+		"French (France)": "Liqueur tannante"
 	},
 	"GAMEPLAY_CookedTanningDescription": {
 		"English": "A dark thick liquid, that is used in preparing leather.",
 		"Turkish": "Deri hazırlamada kullanılan koyu kıvamlı bir sıvıdır.",
 		"Russian": "Темная густая жидкость, изпользуюеться для обработки обработанной кожи. Мерзкая на вкус.",
-		"Italian": "Un liquido nero e denso, che è usato nella preparazione di pelli."
+		"Italian": "Un liquido nero e denso, che è usato nella preparazione di pelli.",
+		"French (France)": "Une liqueur tannante sombre et épaisse, utilisée dans la préparation du cuir."
 	},
 	"GAMEPLAY_UncookedTanning": {
 		"English": "Uncooked Tanning Treebark",
 		"Turkish": "Islak Ağaç Kabuğu",
 		"Russian": "Сырая древесная кора",
-		"Italian": "Corteccia di Albero Bagnata"
+		"Italian": "Corteccia di Albero Bagnata",
+		"French (France)": "Macération d'écorce"
 	},
 	"GAMEPLAY_UncookedTanningDescription": {
 		"English": "Something between bark and tanning. Useless in its current form.",
 		"Turkish": "Kabuk ile tabaklama arasında bir şey. Şu anki haliyle işe yaramaz.",
 		"Russian": "Это что0то меджу корой и дубильный составом, но в данном виде бесполезная.",
-		"Italian": "Qualcosa tra corteccia e concia. Inutile nella sua forma attuale."
+		"Italian": "Qualcosa tra corteccia e concia. Inutile nella sua forma attuale.",
+		"French (France)": "Écorce macérée prête à être portée à ébullition."
 	},
 	"GAMEPLAY_BarkPrepared": {
 		"English": "Prepared Bark",
 		"Turkish": "Hazırlanmış Ağaç Kabuğu",
 		"Russian": "Подготовленная древесная кора",
-		"Italian": "Corteccia Preparata"
+		"Italian": "Corteccia Preparata",
+		"French (France)": "Écorce préparée"
 	},
 	"GAMEPLAY_BarkPreparedDescription": {
 		"English": "A chunk of prepared bark. Could be cooked into food or fried and crushed to get some flour.",
 		"Turkish": "Hazırlanmış ağaç kabuğu parçası. Yemek olarak pişirilebilir veya kızartılıp ezilerek un elde edilebilir.",
 		"Russian": "Подготовленная древесная кора. Можно порезать ее для нитки или обжарить для еды или муки. ",
-		"Italian": "Un pezzo di corteccia preparata. Può essere cotta per consumarla oppure fritta e macinata per ottenere un po' di farina."
+		"Italian": "Un pezzo di corteccia preparata. Può essere cotta per consumarla oppure fritta e macinata per ottenere un po' di farina.",
+		"French (France)": "De l'écorce préparée, elle peut être incorporée à un plat, ou bien torréfiée puis broyée pour obtenir de la farine."
 	},
 	"GAMEPLAY_BarkPreparedFried": {
 		"English": "Fried Prepared Bark",
 		"Turkish": "Kızarmış Ağaç Kabuğu",
 		"Russian": "Обжаренная древесная кора",
-		"Italian": "Corteccia Preparata Fritta"
+		"Italian": "Corteccia Preparata Fritta",
+		"French (France)": "Écorce torréfiée"
 	},
 	"GAMEPLAY_BarkPreparedFriedDescription": {
 		"English": "A bit dry and tough. Tastes like potato chips. Could be crushed into flour.",
 		"Turkish": "Biraz kuru ve sert. Tadı patates cipsi gibi. Ezilerek un haline getirilebilir.",
 		"Russian": "Немного суховат и жесковат, но на вкус как картофельные чипсы. Из достаточного количества можно перемолоть в муку.",
-		"Italian": "Un po' secchi e duri. Hanno un gusto come le patatine. Possono essere macinate per creare farina."
+		"Italian": "Un po' secchi e duri. Hanno un gusto come le patatine. Possono essere macinate per creare farina.",
+		"French (France)": "Un peu sèche et coriace. A un goût de chips. Peut être réduite en farine."
 	},
 	"GAMEPLAY_BarkPreparedPile": {
 		"English": "Pile of Prepared Bark",
 		"Turkish": "Hazırlanmış Ağaç Kabuğu Yığını",
 		"Russian": "Куча подготовленной древесной коры",
-		"Italian": "Pila di Corteccia Preparata"
+		"Italian": "Pila di Corteccia Preparata",
+		"French (France)": "Tas d’écorce préparée"
 	},
 	"GAMEPLAY_BarkPreparedPileDescription": {
 		"English": "A pile of prepared bark, perfect amount to fry in a batch.",
 		"Turkish": "Bir yığın hazırlanmış ağaç kabuğu, bir partide kızartmak için mükemmel miktar.",
 		"Russian": "Кучка подготовленной коры. Идеальное количество для порции.",
-		"Italian": "Una pila di corteccia preparata, quantità perfetta per friggere in gruppo."
+		"Italian": "Una pila di corteccia preparata, quantità perfetta per friggere in gruppo.",
+		"French (France)": "Un tas d’écorce préparée, en quantité idéale pour une friture en une seule fois."
 	},
 	"GAMEPLAY_BarkPreparedFriedPile": {
 		"English": "Pile of Fried Prepared Bark",
 		"Turkish": "Kızarmış Hazır Ağaç Kabuğu Yığını",
 		"Russian": "Обжаренная куча древесной коры",
-		"Italian": "Pila di Corteccia Preparata Fritta"
+		"Italian": "Pila di Corteccia Preparata Fritta",
+		"French (France)": "Tas d'écorce préparée torréfiée"
 	},
 	"GAMEPLAY_BarkPreparedFriedPileDescription": {
 		"English": "A bit dry and tough. Tastes like potato chips. Could be crushed into flour.",
 		"Turkish": "Biraz kuru ve sert. Tadı patates cipsi gibi. Ezilerek un haline getirilebilir.",
 		"Russian": "Немного суховат и жесковат, но на вкус как картофельные чипсы. Из достаточного количества можно перемолоть в муку.",
-		"Italian": "Un po' secchhi e duri. Hanno un gusto come le patatine. Possono essere macinate per creare farina."
+		"Italian": "Un po' secchhi e duri. Hanno un gusto come le patatine. Possono essere macinate per creare farina.",
+		"French (France)": "Un peu sèche et coriace. A un goût de chips. Peut être réduite en farine."
 	},
 	"GAMEPLAY_BirchBarkPreparedFryable": {
 		"English": "Prepared Birch Bark (Fryable)",
 		"Turkish": "Hazırlanmış Huş Kabuğu (Kızartılabilir)",
 		"Russian": "Подготовленная березовая кора (обжариваемая)",
-		"Italian": "Corteccia di Betulla Preparata (Friggibile)"
+		"Italian": "Corteccia di Betulla Preparata (Friggibile)",
+		"French (France)": "Écorce de bouleau préparée (apte à la torréfaction)"
 	},
 	"GAMEPLAY_BirchBarkPreparedFryableDescription": {
 		"English": "A chunk of prepared birch bark. Could be cooked into food or fried.",
 		"Turkish": "Hazırlanmış bir parça huş ağacı kabuğu. Yemek olarak pişirilebilir veya kızartılabilir.",
 		"Russian": "Подготовленная березовая кора. Может быть обжарена для еды.",
-		"Italian": "Un pezzo di corteccia di betulla preparata. Può essere cotta per consumarla oppure fritta."
+		"Italian": "Un pezzo di corteccia di betulla preparata. Può essere cotta per consumarla oppure fritta.",
+		"French (France)": "Écorce de bouleau préparée. Peut être intégrée à un plat ou frite."
 	},
 	"GAMEPLAY_BirchBarkPreparedFried": {
 		"English": "Fried Prepared Birch Bark",
 		"Turkish": "Kızarmış Hazır Huş Kabuğu",
 		"Russian": "Обжаренная березовая кора",
-		"Italian": "Corteccia di Betulla Fritta"
+		"Italian": "Corteccia di Betulla Fritta",
+		"French (France)": "Écorce de bouleau préparée et torréfiée"
 	},
 	"GAMEPLAY_BirchBarkPreparedFriedDescription": {
 		"English": "A bit dry and tough. Tastes like potato chips.",
 		"Turkish": "Biraz kuru ve sert. Tadı patates cipsi gibi.",
 		"Russian": "Немного суховат и жесковат, но на вкус как картофельные чипсы.",
-		"Italian": "Un po' secchi e duri. Hanno un gusto come le patatine."
+		"Italian": "Un po' secchi e duri. Hanno un gusto come le patatine.",
+		"French (France)": "Un peu sèche et coriace. A un goût de chips. Peut être réduite en farine."
 	},
 	"GAMEPLAY_BirchBarkPreparedPile": {
 		"English": "Pile of Prepared Birch Bark",
 		"Turkish": "Hazırlanmış Huş Kabuğu Yığını",
 		"Russian": "Куча подготовленной березовой коры",
-		"Italian": "Pila di Corteccia di Betulla Preparata"
+		"Italian": "Pila di Corteccia di Betulla Preparata",
+		"French (France)": "Tas d'écorce de bouleau préparée"
 	},
 	"GAMEPLAY_BirchBarkPreparedPileDescription": {
 		"English": "A pile of prepared birch bark, perfect amount to fry in a batch.",
 		"Turkish": "Bir yığın hazırlanmış huş ağacı kabuğu, bir partide kızartmak için mükemmel miktar.",
 		"Russian": "Кучка подготовленной березовой коры. Идеальное количество для порции.",
-		"Italian": "Una pila di corteccia di betulla preparata, quantità perfetta per friggere in gruppo."
+		"Italian": "Una pila di corteccia di betulla preparata, quantità perfetta per friggere in gruppo.",
+		"French (France)": "Un tas d’écorce de bouleau préparée, en quantité idéale pour une fournée."
 	},
 	"GAMEPLAY_BirchBarkPreparedFriedPile": {
 		"English": "Pile of Fried Prepared Birch Bark",
 		"Turkish": "Kızarmış Huş Kabuğu Yığını",
 		"Russian": "Обжаренная куча березовой коры",
-		"Italian": "Pila di Corteccia di Betulla Preparata Fritta"
+		"Italian": "Pila di Corteccia di Betulla Preparata Fritta",
+		"French (France)": "Tas d'écorce de bouleau préparé et torréfié"
 	},
 	"GAMEPLAY_BirchBarkPreparedFriedPileDescription": {
 		"English": "A bit dry and tough. Tastes like potato chips.",
 		"Turkish": "Biraz kuru ve sert. Tadı patates cipsi gibi.",
 		"Russian": "Немного суховат и жесковат, но на вкус как картофельные чипсы.",
-		"Italian": "Un po' secchi e duri. Hanno un gusto come le patatine."
+		"Italian": "Un po' secchi e duri. Hanno un gusto come le patatine.",
+		"French (France)": "Un peu sec et coriace. A un goût de chips. Peut être réduit en farine."
 	},
 	"GAMEPLAY_UnCookedBarkNoodles": {
 		"English": "Uncooked Bark Noodles",
 		"Turkish": "Pişmemiş Ağaç Kabuğu Eriştesi",
 		"Russian": "Недоготовленная лапша из коры",
-		"Italian": "Tagliatelle di Corteccia Crudi"
+		"Italian": "Tagliatelle di Corteccia Crudi",
+		"French (France)": "Nouilles d'écorce crues"
 	},
 	"GAMEPLAY_UnCookedBarkNoodlesDescription": {
 		"English": "Prepared bark and water. Doesn't look that enticing.",
 		"Turkish": "Hazır ağaç kabuğu ve su. Pek cazip görünmüyor.",
 		"Russian": "Смесь воды и коры. Выглядит не очень аппетитно.",
-		"Italian": "Corteccia preparata e acqua. Non sembra così attraente."
+		"Italian": "Corteccia preparata e acqua. Non sembra così attraente.",
+		"French (France)": "De l'écorce préparée et de l'eau. Ça n'a pas l'air très appétissant."
 	},
 	"GAMEPLAY_CookedBarkNoodles": {
 		"English": "Bark Noodles",
 		"Turkish": "Ağaç Kabuğu Eriştesi",
 		"Russian": "Лапша из коры",
-		"Italian": "Tagliatelle di Corteccia"
+		"Italian": "Tagliatelle di Corteccia",
+		"French (France)": "Nouilles d'écorce"
 	},
 	"GAMEPLAY_CookedBarkNoodlesDescription": {
 		"English": "A can of cooked prepared bark, some would even call them noodles. Don't ask where the can came from, just enjoy your meal.",
 		"Turkish": "Bir kutu pişmiş hazır ağaç kabuğu, hatta bazıları bunlara erişte bile diyebilir. Kutunun nereden geldiğini sormayın, sadece yemeğinizin tadını çıkarın.",
 		"Russian": "Банка вареной коры, это даже можно назвать лапшой. Не надо спрашивать откуда взялась тут банка, просто ешь и радуйся.",
-		"Italian": "Una lattina di corteccia preparata cotta, qualcuno li chiamerebbe tagliatelle. Non chiedere da dove derivano, goditi il pasto e basta."
+		"Italian": "Una lattina di corteccia preparata cotta, qualcuno li chiamerebbe tagliatelle. Non chiedere da dove derivano, goditi il pasto e basta.",
+		"French (France)": "Une boîte contenant de l'écorce préparée et cuite — certains diraient même qu'il s'agit de nouilles. Ne demandez pas d'où vient cette boîte ; contentez-vous de savourer votre repas."
 	},
 	"GAMEPLAY_UnCookedBarkBannock": {
 		"English": "Uncooked Bark Bannock",
 		"Turkish": "Pişmemiş Ağaç Kabuğu Çöreği",
 		"Russian": "Недоделанная лепешка из березовой коры",
-		"Italian": "Focaccia di Corteccia Cruda"
+		"Italian": "Focaccia di Corteccia Cruda",
+		"French (France)": "Bannique d'écorce crue"
 	},
 	"GAMEPLAY_UnCookedBarkBannockDescription": {
 		"English": "A bannock of all time, in the making. With extra bark.",
 		"Turkish": "Tüm zamanların çöreği, yapım aşamasında. Ekstra kabuklu.",
 		"Russian": "Выпечка из коры. Надо приготовить и узнать каково это на вкус.",
-		"Italian": "Una focaccia di tutti i tempi, in divenire. Con un extra di corteccia."
+		"Italian": "Una focaccia di tutti i tempi, in divenire. Con un extra di corteccia.",
+		"French (France)": "Un pain bannique mémorable, en cours de préparation. Avec un supplément d'écorce."
 	},
 	"GAMEPLAY_CookedBarkBannock": {
 		"English": "Bark Bannock",
 		"Turkish": "Ağaç Kabuğu Çöreği",
 		"Russian": "Лепешка из коры",
-		"Italian": "Focaccia di Corteccia"
+		"Italian": "Focaccia di Corteccia",
+		"French (France)": "Bannique d'écorce"
 	},
 	"GAMEPLAY_CookedBarkBannockDescription": {
 		"English": "Flat bark bread. I heard this stuff is popular in Finland, maybe they get their happiness from it.",
 		"Turkish": "Yassı ağaç kabuklu ekmek. Bu şeyin Finlandiya'da popüler olduğunu duydum, belki de mutluluklarını bundan alıyorlar.",
 		"Russian": "Приготовленная лепешка из коры. Говорят популярна в Финляндии. На удивление придает сил.",
-		"Italian": "Focaccia di corteccia. Ho sentito che questa roba è popolare in Finlandia, forse da questo prendono la loro felicità."
+		"Italian": "Focaccia di corteccia. Ho sentito che questa roba è popolare in Finlandia, forse da questo prendono la loro felicità.",
+		"French (France)": "Pain à l’écorce. Il paraît que c’est très prisé en Finlande ; peut-être est-ce là qu’ils puisent leur bonheur."
 	},
 	"GAMEPLAY_UnCookedBirchBarkNoodles": {
 		"English": "Uncooked Birch Bark Noodles",
 		"Turkish": "Pişmemiş Huş Kabuğu Eriştesi",
 		"Russian": "Недоделанная лапша из березовой коры",
-		"Italian": "Tagliatelle di Corteccia di Betulla Crudi"
+		"Italian": "Tagliatelle di Corteccia di Betulla Crudi",
+		"French (France)": "Nouilles d'écorce de bouleau crues"
 	},
 	"GAMEPLAY_UnCookedBirchBarkNoodlesDescription": {
 		"English": "Prepared bark and water. Doesn't look that enticing.",
 		"Turkish": "Hazır ağaç kabuğu ve su. Pek cazip görünmüyor.",
 		"Russian": "Смесь воды и коры. Выглядит не очень аппетитно.",
-		"Italian": "Corteccia preparata e acqua. Non sembra così attraente."
+		"Italian": "Corteccia preparata e acqua. Non sembra così attraente.",
+		"French (France)": "Écorce préparée et eau. Ça n’a pas l’air très appétissant."
 	},
 	"GAMEPLAY_CookedBirchBarkNoodles": {
 		"English": "Birch Bark Noodles",
 		"Turkish": "Huş Kabuklu Erişte",
 		"Russian": "Лапша из березовой коры",
-		"Italian": "Tagliatelle di Corteccia di Betulla"
+		"Italian": "Tagliatelle di Corteccia di Betulla",
+		"French (France)": "Nouilles à l’écorce de bouleau"
 	},
 	"GAMEPLAY_CookedBirchBarkNoodlesDescription": {
 		"English": "A can of cooked prepared bark, some would even call them noodles. Don't ask where the can came from, just enjoy your meal.",
 		"Turkish": "Bir kutu pişmiş hazır ağaç kabuğu, hatta bazıları bunlara erişte bile diyebilir. Kutunun nereden geldiğini sormayın, sadece yemeğinizin tadını çıkarın.",
 		"Russian": "Банка вареной коры, это даже можно назвать лапшой. Не надо спрашивать откуда взялась тут банка, просто ешь и радуйся.",
-		"Italian": "Una lattina di corteccia preparata cotta, qualcuno li chiamerebbe tagliatelle. Non chiedere da dove derivano, goditi il pasto e basta."
+		"Italian": "Una lattina di corteccia preparata cotta, qualcuno li chiamerebbe tagliatelle. Non chiedere da dove derivano, goditi il pasto e basta.",
+		"French (France)": "Une boîte contenant de l'écorce préparée et cuite — certains diraient même qu'il s'agit de nouilles. Ne demandez pas d'où vient cette boîte ; contentez-vous de savourer votre repas."
 	},
 	"GAMEPLAY_UnCookedBirchBarkBannock": {
 		"English": "Uncooked Birch Bark Bannock",
 		"Turkish": "Pişmemiş Huş Kabuğu Çöreği",
 		"Russian": "Недоделанная лепешка из березовой коры",
-		"Italian": "Focaccia di Corteccia di Betulla Cruda"
+		"Italian": "Focaccia di Corteccia di Betulla Cruda",
+		"French (France)": "Bannique d'écorce de bouleau crue"
 	},
 	"GAMEPLAY_UnCookedBirchBarkBannockDescription": {
 		"English": "A bannock of all time, in the making. With extra bark.",
 		"Turkish": "Tüm zamanların çöreği, yapım aşamasında. Ekstra kabuklu.",
 		"Russian": "Выпечка из коры. Надо приготовить и узнать каково это на вкус.",
-		"Italian": "Una focaccia di tutti i tempi, in divenire. Con un extra di corteccia."
+		"Italian": "Una focaccia di tutti i tempi, in divenire. Con un extra di corteccia.",
+		"French (France)": "Une bannique mémorable, en cours de préparation. Avec un supplément d’écorce de bouleau."
 	},
 	"GAMEPLAY_CookedBirchBarkBannock": {
 		"English": "Birch Bark Bannock",
 		"Turkish": "Huş Kabuğu Çöreği",
 		"Russian": "Лепешка из березовой коры",
-		"Italian": "Focaccia di Corteccia di Betulla"
+		"Italian": "Focaccia di Corteccia di Betulla",
+		"French (France)": "Bannique d'écorce de bouleau"
 	},
 	"GAMEPLAY_CookedBirchBarkBannockDescription": {
 		"English": "Flat bark bread. I heard this stuff is popular in Finland, maybe they get their happiness from it.",
 		"Turkish": "Yassı ağaç kabuklu ekmek. Bu şeyin Finlandiya'da popüler olduğunu duydum, belki de mutluluklarını bundan alıyorlar.",
 		"Russian": "Приготовленная лепешка из березовой коры. Говорят популярна в Финляндии. Хороша чтобы забить желудок.",
-		"Italian": "Focaccia di corteccia. Ho sentito che questa roba è popolare in Finlandia, forse da questo prendono la loro felicità."
+		"Italian": "Focaccia di corteccia. Ho sentito che questa roba è popolare in Finlandia, forse da questo prendono la loro felicità.",
+		"French (France)": "Pain à l’écorce de bouleaux. Il paraît que c’est très prisé en Finlande ; peut-être est-ce là qu’ils puisent leur bonheur."
 	},
 	"GAMEPLAY_ImprovedJacketLeather": {
 		"English": "Improved Flight Jacket",
 		"Turkish": "Deri Yamalı Uçuş Ceketi",
 		"Russian": "Прошитая куртка летчика",
-		"Italian": "Giacca da Aviatore Migliorata"
+		"Italian": "Giacca da Aviatore Migliorata",
+		"French (France)": "Blouson d'aviateur amélioré"
 	},
 	"GAMEPLAY_ImprovedJacketLeatherDescription": {
 		"English": "An already thick leather jacket modified with extra patches of leather. Should give you an extra second or two to escape a struggle.",
 		"Turkish": "Zaten kalın olan deri ceket ekstra deri parçalarla değiştirilmiş. Boğuşmadan kaçmak için fazladan bir iki saniye kazandırır.",
 		"Russian": "И так плотная куртка летчика была прошита дополнительными слоями кожи и ткани. Теперь все ее характеристики улучшены.",
-		"Italian": "Una giacca di pelle già spessa modificata con toppe di pelli extra. Dovrebbe darti qualche secondo in più per fuggire dalle lotte."
+		"Italian": "Una giacca di pelle già spessa modificata con toppe di pelli extra. Dovrebbe darti qualche secondo in più per fuggire dalle lotte.",
+		"French (France)": "Une veste en cuir déjà épaisse, modifiée par l'ajout de pièces de cuir supplémentaires. Elle devrait vous offrir une seconde ou deux de répit pour vous extraire d'une lutte."
 	},
 	"GAMEPLAY_ImprovedDownInsulation": {
 		"English": "Improved Down Insulation",
 		"Turkish": "Deri Yamalı İzolasyon Battaniyesi",
 		"Russian": "Прошитая утепленная подкладка",
-		"Italian": "Strato Isolante Migliorato"
+		"Italian": "Strato Isolante Migliorato",
+		"French (France)": "Isolation en duvet améliorée"
 	},
 	"GAMEPLAY_ImprovedDownInsulationDescription": {
 		"English": "A base layer improved with patches of leather. Warms the core to the point of sweating.",
 		"Turkish": "Deri yamaları ile geliştirilmiş bir taban katmanı. Çekirdeği terleme noktasına kadar ısıtır.",
 		"Russian": "Нижний слой был прошит кусками кожи и ткани. Теперь тепло сохраняеться дольше.",
-		"Italian": "Uno strato di base migliorato con toppe di pelli. Scalda il core fino a far sudare."
+		"Italian": "Uno strato di base migliorato con toppe di pelli. Scalda il core fino a far sudare.",
+		"French (France)": "Une couche de base rehaussée d’empiècements en cuir. Elle réchauffe le buste, au point de faire transpirer."
 	},
 	"GAMEPLAY_ImprovedLongJohns": {
 		"English": "Improved Underwear",
 		"Turkish": "Deri Yamalı İçlik",
 		"Russian": "Прошитое термобелье",
-		"Italian": "Intimo Termico Migliorato"
+		"Italian": "Intimo Termico Migliorato",
+		"French (France)": "Sous-vêtements améliorés"
 	},
 	"GAMEPLAY_ImprovedLongJohnsDescription": {
 		"English": "Thermal underwear with loads of leather patches. Might get a bit sweaty.",
 		"Turkish": "Bir sürü deri yamalı termal iç çamaşırı. Biraz terletebilir.",
 		"Russian": "Термобелье с прошитым слоем из кожи. Сохраняет тепло лучше.",
-		"Italian": "Intimo termico con tante toppe di pelli. Potrebbe causare un po' di sudore."
+		"Italian": "Intimo termico con tante toppe di pelli. Potrebbe causare un po' di sudore.",
+		"French (France)": "Sous-vêtements thermiques agrémentés de nombreux empiècements en cuir. On risque de pas mal transpirer."
 	},
 	"GAMEPLAY_ImprovisedFlask": {
 		"English": "Improvised Flask",
 		"Turkish": "El Yapımı Matara",
 		"Russian": "Самодельный термос",
-		"Italian": "Borraccia Improvvisata"
+		"Italian": "Borraccia Improvvisata",
+		"French (France)": "Gourde isotherme rustique"
 	},
 	"GAMEPLAY_ImprovisedFlaskDescription": {
 		"English": "A can wrapped in some cloth with a small lid. Will keep your drinks warmer longer than your regular cup.",
 		"Turkish": "Küçük bir kapakla beze sarılmış bir kutu. İçeceklerinizi normal bardağınızdan daha uzun süre sıcak tutacaktır.",
 		"Russian": "Банка завернутая в ткань с небольшой крышкой. В ней напитки остануться горячими чуть дольше, чем просто в кружке.",
-		"Italian": "Una lattina avvolta in qualche pezzo di stoffa e un piccolo coperchio. Terrà le tue bevande calde più a lungo rispetto alle tue tazze regolari."
+		"Italian": "Una lattina avvolta in qualche pezzo di stoffa e un piccolo coperchio. Terrà le tue bevande calde più a lungo rispetto alle tue tazze regolari.",
+		"French (France)": "Une gourde enveloppée dans du tissu, dotée d’un petit couvercle. Elle permettra de garder vos boissons chaudes plus longtemps qu’une tasse ordinaire."
 	},
 	"GAMEPLAY_InsulatedFlask_Paint": {
 		"English": "Paint Insulated Flask",
 		"Turkish": "Boya İzoleli Matara",
 		"Russian": "Термос с болью",
-		"Italian": "Borraccia Termica Colorata"
+		"Italian": "Borraccia Termica Colorata",
+		"French (France)": "Gourde isotherme peinte"
 	},
 	"GAMEPLAY_InsulatedFlask_PaintDescription": {
 		"English": "A portable container for keeping beverages warm. Seems to keep your drink warm for a strangely long time.",
 		"Turkish": "İçecekleri sıcak tutmak için taşınabilir bir kap. İçeceğinizi garip bir şekilde uzun süre sıcak tutuyor gibi görünüyor.",
 		"Russian": "Переносной контейнер для хранения теплых напитков.",
-		"Italian": "Un contenitore portatile per mantenere calde le bevande. Sembra di mantenere le tue bevande calde per un tempo stranamente lungo."
+		"Italian": "Un contenitore portatile per mantenere calde le bevande. Sembra di mantenere le tue bevande calde per un tempo stranamente lungo.",
+		"French (France)": "Un récipient portable pour garder les boissons au chaud. Il semble maintenir votre boisson chaude pendant une durée étonnamment longue."
 	},
 	"GAMEPLAY_InsulatedFlask_T_A": {
 		"English": "Insulated Flask",
 		"Turkish": "Yalıtımlı Matara",
 		"Russian": "Термос",
-		"Italian": "Borraccia Termica"
+		"Italian": "Borraccia Termica",
+		"French (France)": "Gourde isotherme"
 	},
 	"GAMEPLAY_InsulatedFlask_T_ADescription": {
 		"English": "A portable container for keeping beverages warm.",
 		"Turkish": "İçecekleri sıcak tutmak için taşınabilir bir kap.",
 		"Russian": "Переносной контейнер для хранения теплых напитков.",
-		"Italian": "Un contenitore portatile per mantenere calde le bevande."
+		"Italian": "Un contenitore portatile per mantenere calde le bevande.",
+		"French (France)": "Récipient portable servant à maintenir les boissons au chaud."
 	},
 	"GAMEPLAY_InsulatedFlask_T_B": {
 		"English": "Insulated Flask",
 		"Turkish": "Yalıtımlı Matara",
 		"Russian": "Термос",
-		"Italian": "Borraccia Termica"
+		"Italian": "Borraccia Termica",
+		"French (France)": "Gourde isotherme"
 	},
 	"GAMEPLAY_InsulatedFlask_T_BDescription": {
 		"English": "A portable container for keeping beverages warm.",
 		"Turkish": "İçecekleri sıcak tutmak için taşınabilir bir kap.",
 		"Russian": "Переносной контейнер для хранения теплых напитков.",
-		"Italian": "Un contenitore portatile per mantenere calde le bevande."
+		"Italian": "Un contenitore portatile per mantenere calde le bevande.",
+		"French (France)": "Récipient portable servant à maintenir les boissons au chaud."
 	},
 	"GAMEPLAY_InsulatedFlask_T_C": {
 		"English": "Insulated Flask",
 		"Turkish": "Yalıtımlı Matara",
 		"Russian": "Термос",
-		"Italian": "Borraccia Termica"
+		"Italian": "Borraccia Termica",
+		"French (France)": "Gourde isotherme"
 	},
 	"GAMEPLAY_InsulatedFlask_T_CDescription": {
 		"English": "A portable container for keeping beverages warm. Seems to have belonged to a tourist.",
 		"Turkish": "İçecekleri sıcak tutmak için taşınabilir bir kap. Bir turiste ait gibi görünüyor.",
 		"Russian": "Переносной контейнер для хранения теплых напитков.",
-		"Italian": "Un contenitore portatile per mantenere calde le bevande. Sembra che apparteneva a un turista."
+		"Italian": "Un contenitore portatile per mantenere calde le bevande. Sembra che apparteneva a un turista.",
+		"French (France)": "Un récipient portatif servant à garder les boissons au chaud. Il semble avoir appartenu à un touriste."
 	},
 	"GAMEPLAY_PryTool": {
 		"English": "Pry Tool",
 		"Turkish": "Maymuncuk",
 		"Russian": "Монтировочный инструмент",
-		"Italian": "Attrezzo di Leva"
+		"Italian": "Attrezzo di Leva",
+		"French (France)": "Mini pied-de-biche"
 	},
 	"GAMEPLAY_PryToolDescription": {
 		"English": "Usually used for breaking into cars, but maybe you could open some doors instead.",
 		"Turkish": "Genellikle arabalara girmek için kullanılır, ama belki bunun yerine bazı kapıları açabilirsiniz.",
 		"Russian": "Обычно используеться чтобы вскрыть машину, но в целом ей можно открыть некоторые двери.",
-		"Italian": "Generalmente usato per l'irruzione nelle auto, ma forse potresti invece aprire qualche porta."
+		"Italian": "Generalmente usato per l'irruzione nelle auto, ma forse potresti invece aprire qualche porta.",
+		"French (France)": "Ça sert généralement à forcer les voitures, mais peut-être pourriez-vous plutôt vous en servir pour ouvrir des portes."
 	},
 	"GAMEPLAY_LW_NoScrape": {
 		"English": "You require a knife for this action",
 		"Turkish": "Bu eylem için bir bıçağa ihtiyacınız var",
 		"Russian": "Для этого вам требуется нож",
-		"Italian": "Ti serve un coltello per questa azione"
+		"Italian": "Ti serve un coltello per questa azione",
+		"French (France)": "Vous aurez besoin d'un couteau pour cette action"
 	},
 	"GAMEPLAY_LW_ScrapeProgressBar": {
 		"English": "Scraping...",
 		"Turkish": "Yüzülüyor",
 		"Russian": "Обработка...",
-		"Italian": "Raschiando..."
+		"Italian": "Raschiando...",
+		"French (France)": "Raclage en cours..."
 	},
 	"GAMEPLAY_LW_ScrapeLabel": {
 		"English": "Scrape",
 		"Turkish": "Sıyır",
 		"Russian": "Обработать",
-		"Italian": "Raschia"
+		"Italian": "Raschia",
+		"French (France)": "Racler"
 	},
 	"GAMEPLAY_LW_NoLeatherScraped": {
 		"English": "5 Pieces of scraped leather are required for this action",
 		"Turkish": "Bu eylem için 5 yüzülmüş deri gerekir",
 		"Russian": "Для этого вам требуеться 5 обработанной кожи",
-		"Italian": "Ti servono 5 pezzi di pelle raschiata per questa azione"
+		"Italian": "Ti servono 5 pezzi di pelle raschiata per questa azione",
+		"French (France)": "5 morceaux de cuir raclé sont requis pour cette action"
 	},
 	"GAMEPLAY_LW_TanLeatherProgressBar": {
 		"English": "Soaking...",
 		"Turkish": "Sırılsıklam...",
 		"Russian": "Смешивание",
-		"Italian": "Ammollamento..."
+		"Italian": "Ammollamento...",
+		"French (France)": "Trempage en cours..."
 	},
 	"GAMEPLAY_LW_AddLeatherLabel": {
 		"English": "Soak",
 		"Turkish": "Islat",
 		"Russian": "Смешать",
-		"Italian": "Bagna"
+		"Italian": "Bagna",
+		"French (France)": "Faire tremper"
 	},
 	"GAMEPLAY_LW_NoTanning": {
 		"English": "Tanning is required for this action",
 		"Turkish": "Bu eylem için tabaklamaya ihtiyacınız var",
 		"Russian": "Для этого вам нужен дубильный состав",
-		"Italian": "Ti serve una concia per questa azione"
+		"Italian": "Ti serve una concia per questa azione",
+		"French (France)": "Une solution de tannage est requise pour cette action"
 	},
 	"GAMEPLAY_LW_AddTanningProgressBar": {
 		"English": "Filling...",
 		"Turkish": "Dolduruyorum.",
 		"Russian": "Заполнение",
-		"Italian": "Riempimento..."
+		"Italian": "Riempimento...",
+		"French (France)": "Remplissage en cours..."
 	},
 	"GAMEPLAY_LW_AddTanningLabel": {
 		"English": "Add Tan",
 		"Turkish": "Tabaklama ekle",
 		"Russian": "Залить состав",
-		"Italian": "Aggiungi Concia"
+		"Italian": "Aggiungi Concia",
+		"French (France)": "Ajouter du tanin"
 	},
 	"GAMEPLAY_LW_NoBark": {
 		"English": "pieces of bark are required for this action",
 		"Turkish": "Bu eylem için 35 parçaya ihtiyacınız var",
 		"Russian": "Для этого вам надо 35 штук",
-		"Italian": "Ti servono 35 pezzi per questa azione"
+		"Italian": "Ti servono 35 pezzi per questa azione",
+		"French (France)": "35 morceaux d'écorce sont requis pour cette action"
 	},
 	"GAMEPLAY_LW_NoBarkSmallPile": {
 		"English": "You require 5 pieces for this action",
 		"Turkish": "Bu eylem için 5 parçaya ihtiyacınız var",
 		"Russian": "Для этого вами надо 5 штук",
-		"Italian": "Ti servono 5 pezzi per questa azione"
+		"Italian": "Ti servono 5 pezzi per questa azione",
+		"French (France)": "5 morceaux sont requis pour cette action"
 	},
 	"GAMEPLAY_LW_CrushProgressBar": {
 		"English": "Crushing...",
 		"Turkish": "Eziliyor...",
 		"Russian": "Перетирание...",
-		"Italian": "Macinamento..."
+		"Italian": "Macinamento...",
+		"French (France)": "Broyage en cours..."
 	},
 	"GAMEPLAY_LW_NoBarkLarge": {
 		"English": "You require 7 pieces for this action",
 		"Turkish": "Bu eylem için 7 parçaya ihtiyacınız var",
 		"Russian": "Для этого вам надо 7 штук",
-		"Italian": "Ti servono 7 pezzi per questa azione"
+		"Italian": "Ti servono 7 pezzi per questa azione",
+		"French (France)": "7 morceaux sont requis pour cette action"
 	},
 	"GAMEPLAY_LW_CrushBarkLabel": {
 		"English": "Crush",
 		"Turkish": "Ez",
 		"Russian": "Перетереть",
-		"Italian": "Macina"
+		"Italian": "Macina",
+		"French (France)": "Broyer"
 	},
 	"GAMEPLAY_LW_PileBarkLabel": {
 		"English": "Pile",
 		"Turkish": "Yığın",
 		"Russian": "Объединить",
-		"Italian": "Pila"
+		"Italian": "Pila",
+		"French (France)": "Empiler"
 	},
 	"GAMEPLAY_LW_PileProgressBar": {
 		"English": "Piling...",
 		"Turkish": "Yığınlanıyor...",
 		"Russian": "Объединение...",
-		"Italian": "Accumulamento..."
+		"Italian": "Accumulamento...",
+		"French (France)": "Empilage en cours..."
 	},
 	"GAMEPLAY_LW_UnPileProgressBar": {
 		"English": "Unpiling...",
 		"Turkish": "Ayrılıyor...",
 		"Russian": "Разъединение...",
-		"Italian": "Disimpilamento..."
+		"Italian": "Disimpilamento...",
+		"French (France)": "Désempilage en cours..."
 	},
 	"GAMEPLAY_LW_NoTool": {
 		"English": "You require a hammer/stone",
 		"Turkish": "Bir çekiç veya taşa ihtiyacınız var",
 		"Russian": "Для этого вам нужен молот/камень",
-		"Italian": "Ti serve un martello/roccia"
+		"Italian": "Ti serve un martello/roccia",
+		"French (France)": "Un marteau ou une pierre est requis"
 	},
 	"GAMEPLAY_LW_PlaceBoxLabel": {
 		"English": "Place",
 		"Turkish": "Yerleştir",
 		"Russian": "Разместить",
-		"Italian": "Piazza"
+		"Italian": "Piazza",
+		"French (France)": "Placer"
 	},
 	"GAMEPLAY_LW_FryBirchLabel": {
 		"English": "To Cook",
 		"Turkish": "Pişirmek İçin",
 		"Russian": "Обжариваемым",
-		"Italian": "Cucinare"
+		"Italian": "Cucinare",
+		"French (France)": "Pour cuisiner"
 	},
 	"GAMEPLAY_LW_ReturnBirchLabel": {
 		"English": "To Craft",
 		"Turkish": "Üretmek için",
-		"Italian": "Creare"
+		"Italian": "Creare",
+		"French (France)": "Pour fabriquer"
 	},
 	"GAMEPLAY_LW_UnPileBarkLabel": {
 		"English": "Unpile",
 		"Turkish": "Ayır",
 		"Russian": "Разъединить",
-		"Italian": "Disimpila"
+		"Italian": "Disimpila",
+		"French (France)": "Désempiler"
 	},
 	"GAMEPLAY_LW_NoRope": {
 		"English": "You require 3 pieces for this action",
 		"Turkish": "Bu eylem için 3 parçaya ihtiyacınız var",
 		"Russian": "Для этого вам надо 3 штуки",
-		"Italian": "Ti servono 3 pezzi per questa azione"
+		"Italian": "Ti servono 3 pezzi per questa azione",
+		"French (France)": "3 morceaux sont requis pour cette action"
 	},
 	"GAMEPLAY_LW_MakeRopeLabel": {
 		"English": "Make Rope",
 		"Turkish": "Halat Yapın",
 		"Russian": "Нитку",
-		"Italian": "Crea Corda"
+		"Italian": "Crea Corda",
+		"French (France)": "Fabriquer une corde"
 	},
 	"GAMEPLAY_LW_MakeRopeProgressBar": {
 		"English": "Stripping...",
 		"Turkish": "Sıyırılıyor",
 		"Russian": "Нарезание...",
-		"Italian": "Spogliamento..."
+		"Italian": "Spogliamento...",
+		"French (France)": "Découpage en lanières..."
+		
 	},
 	"GAMEPLAY_LW_NoString": {
 		"English": "You require 3 pieces for this action",
 		"Turkish": "Bu eylem için 3 parçaya ihtiyacınız var",
 		"Russian": "Для этого надо 3 штуки",
-		"Italian": "Ti servono 3 pezzi per questa azione"
+		"Italian": "Ti servono 3 pezzi per questa azione",
+		"French (France)": "3 morceaux sont requis pour cette action"
+		
 	},
 	"GAMEPLAY_LW_MakeStringLabel": {
 		"English": "Make String",
 		"Turkish": "Dize Yap",
 		"Russian": "Пучок ниток",
-		"Italian": "Crea Stringa"
+		"Italian": "Crea Stringa",
+	"French (France)": "Fabriquer une ficelle"
 	},
 	"GAMEPLAY_LW_MakeStringProgressBar": {
 		"English": "Bundling...",
 		"Turkish": "Paketleniyor...",
 		"Russian": "Связывание...",
-		"Italian": "Raggruppamento..."
+		"Italian": "Raggruppamento...",
+		"French (France)": "Assemblage en cours..."
 	},
 	"GAMEPLAY_LW_NeedTanningAmount": {
-		"English": "Tanning is required for this action."
+		"English": "Tanning is required for this action.",
+		"French (France)": "de tanin est requis pour cette action."
 	},
 	"GAMEPLAY_LW_NeedPieces": {
-		"English": "Bark pieces required for this action."
+		"English": "Bark pieces required for this action.",
+		"French (France)": "morceaux d'écorce sont requis pour cette action."
 	},
   "GAMEPLAY_BannockSingle": {
     "English": "Bannock",
