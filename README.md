@@ -1,13 +1,11 @@
 <img width="1920" height="1080" alt="Thumb_Leatherworks" src="https://github.com/user-attachments/assets/b7738e03-d8bb-4403-9ff0-bda51d8d8c3f" />
 
 -----
-
-**Leatherworks is a mod for [The Long Dark](https://www.thelongdark.com). A video game developed by [Hinterland Games](https://hinterlandgames.com/).**
+> **Leatherworks is a mod for [The Long Dark](https://www.thelongdark.com). A video game developed by [Hinterland Games](https://hinterlandgames.com/).**
 
 ## **Features**
 
  **Leatherworks is a modification that makes leather a renewable resource.**
-  
   - **Leather-making mechanic:** Fairly simple process that allows the player to make cured leather from animal hides/pelts.
   - **Improvised Insulated Flask:** An Improvised version of insulated flask. Keeps drinks warm for a little longer.  
   - **Insulated Flasks:** More variants of existing vanilla flasks.
@@ -16,9 +14,6 @@
 
 > [!TIP]
 > **For detailed explanation and description of the mods features please visit the mod's [Wiki](https://github.com/Sm4rtBoyTom/Leatherworks/wiki) INCOMPLETE!**
-
-> [!NOTE]
-> As of release 1.3.1 Leatherworks is natively compatible with [Camping Tools](https://github.com/Jods-Its/Jods-Camping-Tools) by [Jods-Its](https://github.com/Jods-Its).
 
 ## **Required Dependencies**
 
@@ -38,7 +33,7 @@
 
 ### Special thanks to:
   - **mik5937** - For providing Russian translations.
-
+  - **[danaryslog](https://github.com/danaryslog)** - For providing French translations.
   - **[TonisGaming](https://github.com/TonisGaming) - The original author of the mod.**
 
 > Note: If you don't see your name in the contributors list and wish to be mentioned, please let me know via DM on Discord.
@@ -50,7 +45,6 @@ If you wish to support me, you can do so here!
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q5Q31UDW4J)
 
 ## **LLM Notice**
-
 > [!IMPORTANT]
 > **As of version 1.3.1 this mod has been partially developed with the assistance of LLMs.** _(AI tools)_
 > **LLMs were specifically used for debugging assistance and partial code restructuring.**
